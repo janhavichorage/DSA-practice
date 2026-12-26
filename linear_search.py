@@ -6,5 +6,5 @@ for i in range(len(numbers)):
         print("element found at position",i)
         found =True
         break
-    if numbers[i]==False:
-        print("elemnt not found")
+if found==False:
+    print("elemnt not found")
